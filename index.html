@@ -1,0 +1,689 @@
+<!doctype html><html><head><meta charset="utf8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>artifact-sync,artifact-local{display:contents}</style></head><body>
+<title>Gaby &amp; Catherine Wedding</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Josefin+Sans:wght@300;400;600&amp;family=Pinyon+Script&amp;display=swap">
+<style>
+/* Layout concept: the invitation's arch, repeated. Burgundy night hero, ivory invitation-card details, burgundy RSVP. Gold line work throughout. */
+:root {
+  --wine: #5a0b1f;
+  --wine-deep: #430817;
+  --gold: #e3a64a;
+  --gold-dim: #b98433;
+  --ivory: #fbf6ee;
+  --terracotta: #a5524a;
+  --ink: #3b1119;
+  --script: "Pinyon Script", "Snell Roundhand", cursive;
+  --numeral: "Abril Fatface", "Bodoni 72", Georgia, serif;
+  --sans: "Josefin Sans", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--wine);
+  color: var(--ivory);
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+.wrap {
+  width: 100%;
+  max-width: 62rem;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.caps {
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, rgba(227,166,74,0.10), transparent 60%),
+    var(--wine);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem);
+  padding-bottom: 3.5rem;
+}
+.hero .wrap { display: flex; flex-direction: column; align-items: center; }
+.arch {
+  width: min(100%, 25rem);
+  border: 1px solid var(--gold);
+  border-radius: 999px 999px 0 0;
+  padding: 4.5rem 1.5rem 3rem;
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  color: var(--gold);
+}
+.monogram { display: flex; align-items: flex-end; gap: 0.4rem; font-family: var(--numeral); font-size: 3rem; line-height: 1; }
+.monogram svg { width: 2.2rem; height: 4rem; margin-bottom: -0.3rem; }
+.arch .caps { margin: 1.25rem 0 0; font-size: 0.82rem; }
+.rule { width: 7rem; height: 1px; background: linear-gradient(90deg, transparent, var(--gold-dim), transparent); margin: 1.1rem 0; }
+.weekday { letter-spacing: 0.3em; font-size: 1rem; margin: 0; }
+.datebar { display: flex; align-items: center; gap: 0.9rem; margin-top: 0.4rem; letter-spacing: 0.28em; font-size: 1.2rem; }
+.datebar .day {
+  font-family: var(--numeral);
+  font-size: 4.2rem; line-height: 1; letter-spacing: 0;
+  padding: 0 0.7rem;
+  border-left: 1px solid var(--gold); border-right: 1px solid var(--gold);
+}
+.hero h1 {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 13vw, 6.5rem);
+  line-height: 1.05;
+  margin: 2.5rem 0 0;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--ivory);
+}
+.hero h1 .amp { color: var(--gold); display: block; font-size: 0.7em; line-height: 1; }
+.hero .invite-line { margin: 1.25rem 0 0; text-align: center; letter-spacing: 0.06em; max-width: 30rem; }
+.countdown { margin-top: 2rem; display: flex; align-items: baseline; gap: 0.6rem; color: var(--gold); }
+.countdown .n { font-family: var(--numeral); font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-top: 2rem; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 2.9rem; padding: 0.6rem 1.5rem;
+  font: 600 0.8rem/1 var(--sans); letter-spacing: 0.2em; text-transform: uppercase;
+  text-decoration: none; cursor: pointer;
+  border: 1px solid var(--gold); border-radius: 0;
+  background: transparent; color: var(--gold);
+  transition: background 0.2s, color 0.2s;
+}
+.btn:hover { background: rgba(227,166,74,0.14); }
+.btn.solid { background: var(--gold); color: var(--wine-deep); }
+.btn.solid:hover { background: #efb85f; }
+.btn.on-ivory { border-color: var(--terracotta); color: var(--terracotta); }
+.btn.on-ivory:hover { background: rgba(165,82,74,0.09); }
+.btn.on-ivory.solid { background: var(--terracotta); color: var(--ivory); }
+.btn.on-ivory.solid:hover { background: #8f433c; }
+.btn[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
+
+/* ---------- Invitation card (details) ---------- */
+.card-band { background: var(--ivory); color: var(--terracotta); padding-block: 4.5rem; }
+.card-band h2, .band-title {
+  font-family: var(--script); font-weight: 400; font-size: clamp(2.4rem, 8vw, 3.6rem);
+  line-height: 1.1; margin: 0; text-align: center;
+}
+.card-band .sub { text-align: center; margin: 0.4rem 0 0; }
+.details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin-top: 2.75rem; border-top: 1px solid rgba(165,82,74,0.35); }
+.detail { padding: 2rem 1.25rem; text-align: center; min-width: 0; }
+.detail + .detail { border-left: 1px solid rgba(165,82,74,0.35); }
+.detail .caps { margin: 0; }
+.detail .time { font-family: var(--numeral); font-size: 2.6rem; line-height: 1.1; margin: 0.6rem 0 0.2rem; }
+.detail .place { margin: 0; color: var(--ink); }
+.detail .place b { font-weight: 600; }
+.verse { text-align: center; margin: 2.75rem auto 0; max-width: 30rem; font-style: italic; color: var(--ink); opacity: 0.8; }
+.verse cite { display: block; font-style: normal; margin-top: 0.4rem; }
+
+/* ---------- Couple ---------- */
+.couple-band { padding-block: 4.5rem; background: var(--wine-deep); }
+.band-title { color: var(--ivory); }
+.couple { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 2.5rem auto 0; max-width: 38rem; }
+.portrait { margin: 0; text-align: center; min-width: 0; }
+.frame {
+  position: relative; aspect-ratio: 4 / 5; max-width: 100%;
+  border: 1px solid var(--gold);
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
+  background: var(--wine);
+  display: grid; place-items: center;
+}
+.frame img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; user-select: none; -webkit-user-drag: none; }
+.frame.editing { cursor: grab; touch-action: none; box-shadow: 0 0 0 3px rgba(227,166,74,0.35); }
+.frame.editing:active { cursor: grabbing; }
+.crop-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: center; margin-top: 2rem; }
+.crop-hint { margin: 0; flex-basis: 100%; text-align: center; font-size: 0.95rem; opacity: 0.85; }
+.crop-hint.err { color: #ffb4a8; opacity: 1; }
+.crop-ctl { display: grid; gap: 0.3rem; margin-top: 0.75rem; text-align: left; }
+.crop-ctl label { font-weight: 600; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+.crop-ctl input[type="range"] { width: 100%; accent-color: var(--gold); min-height: 1.5rem; }
+.frame .initial { font-family: var(--numeral); font-size: 4.5rem; color: var(--gold); opacity: 0.55; }
+.portrait figcaption { font-family: var(--script); font-size: 2.2rem; color: var(--gold); margin-top: 0.75rem; line-height: 1.1; }
+
+/* ---------- Venue ---------- */
+.venue-band { padding-block: 4.5rem; background: var(--wine); }
+.venue { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 2rem; align-items: stretch; margin-top: 2.5rem; }
+.pin-card {
+  border: 1px solid var(--gold); padding: 1.75rem; min-width: 0;
+  display: flex; flex-direction: column; gap: 1.1rem; justify-content: center;
+}
+.pin-card address { font-style: normal; letter-spacing: 0.04em; }
+.pin-card address b { display: block; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); font-size: 0.85rem; margin-bottom: 0.3rem; }
+.pin-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.routemap { min-width: 0; border: 1px solid var(--gold-dim); background: var(--wine-deep); display: grid; place-items: center; padding: 1rem; }
+.routemap svg { width: 100%; height: auto; max-height: 20rem; }
+.venue-note { margin: 1rem 0 0; font-size: 0.95rem; opacity: 0.85; text-align: center; }
+.venue-note .copied { color: var(--gold); }
+
+/* ---------- RSVP ---------- */
+.rsvp-band { padding-block: 4.5rem 5rem; background: var(--ivory); color: var(--terracotta); }
+.rsvp-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.5rem; margin-top: 2.5rem; align-items: start; }
+form { display: grid; gap: 1.25rem; min-width: 0; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend, label.lab { display: block; padding: 0; margin-bottom: 0.4rem; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--terracotta); }
+input[type="text"], select, textarea {
+  width: 100%; font: inherit; font-weight: 400; color: var(--ink);
+  background: #fff; border: 1px solid rgba(165,82,74,0.55); border-radius: 0;
+  padding: 0.7rem 0.85rem; min-height: 2.9rem;
+}
+textarea { min-height: 5.5rem; resize: vertical; }
+input::placeholder, textarea::placeholder { color: rgba(59,17,25,0.45); }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+.choice { position: relative; }
+.choice input { position: absolute; opacity: 0; inset: 0; cursor: pointer; margin: 0; }
+.choice span {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 3.2rem; padding: 0.5rem 0.75rem;
+  border: 1px solid rgba(165,82,74,0.55); background: #fff; color: var(--ink);
+  font-weight: 400; line-height: 1.3;
+}
+.choice input:checked + span { background: var(--terracotta); border-color: var(--terracotta); color: var(--ivory); }
+.choice input:focus-visible + span { outline: 2px solid var(--terracotta); outline-offset: 3px; }
+.preview-box textarea { background: rgba(165,82,74,0.06); font-size: 0.95rem; }
+.send-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+.hint { margin: 0; font-size: 0.92rem; color: var(--ink); opacity: 0.8; }
+.contact-card { border: 1px solid rgba(165,82,74,0.55); padding: 1.5rem; color: var(--ink); }
+.contact-card h3 { margin: 0 0 0.75rem; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--terracotta); }
+.contact-card .by { margin: 0 0 1.1rem; }
+.contact-card .by b { display: block; font-weight: 600; }
+.contact-card .by span { font-variant-numeric: tabular-nums; letter-spacing: 0.04em; user-select: all; }
+.deadline { font-family: var(--numeral); font-size: 1.9rem; line-height: 1.15; color: var(--terracotta); margin: 0 0 1.25rem; }
+
+footer { background: var(--wine-deep); padding-block: 2.5rem calc(2.5rem); text-align: center; }
+footer .script { font-family: var(--script); font-size: 2.2rem; color: var(--gold); margin: 0; }
+footer p { margin: 0.4rem 0 0; opacity: 0.8; }
+
+@media (max-width: 700px) {
+  .details, .venue, .rsvp-grid { grid-template-columns: minmax(0, 1fr); }
+  .detail + .detail { border-left: 0; border-top: 1px solid rgba(165,82,74,0.35); }
+  .arch { padding-top: 3.5rem; }
+  .card-band, .couple-band, .venue-band { padding-block: 3.25rem; }
+  .rsvp-band { padding-block: 3.25rem 3.5rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="arch">
+      <div class="monogram" aria-label="G and C">
+        <span>G</span>
+        <svg viewBox="0 0 40 72" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+          <path d="M20 70 C20 52 20 36 20 14"></path>
+          <ellipse cx="20" cy="9" rx="3.2" ry="8"></ellipse>
+          <ellipse cx="13" cy="26" rx="3.4" ry="9" transform="rotate(-14 13 26)"></ellipse>
+          <ellipse cx="27.5" cy="32" rx="3.4" ry="9" transform="rotate(12 27.5 32)"></ellipse>
+          <ellipse cx="14" cy="46" rx="3" ry="7" transform="rotate(-10 14 46)"></ellipse>
+        </svg>
+        <span>C</span>
+      </div>
+      <p class="caps">Save the date</p>
+      <div class="rule"></div>
+      <p class="weekday">MON</p>
+      <div class="datebar" aria-label="Monday, 1 February 2027">
+        <span>FEB</span><span class="day">01</span><span>2027</span>
+      </div>
+    </div>
+
+    <h1>Gaby <span class="amp">&amp;</span> Catherine</h1>
+    <p class="invite-line">Together with their families, request the pleasure of your company at the ceremony of their wedding.</p>
+
+    <div class="countdown" aria-live="polite">
+      <span class="n" id="days">67</span>
+      <span class="caps" id="days-label">days to go</span>
+    </div>
+
+    <div class="hero-actions">
+      <a class="btn solid" href="#rsvp">RSVP</a>
+      <a class="btn" href="#venue">Find the venue</a>
+    </div>
+  </div>
+</header>
+
+<section class="card-band" id="details">
+  <div class="wrap">
+    <h2>The wedding day</h2>
+    <p class="caps sub">Monday, 1 February 2027</p>
+    <div class="details">
+      <div class="detail">
+        <p class="caps">Ceremony</p>
+        <p class="time">4:00 PM</p>
+        <p class="place"><b>The Pavilion</b><br>Base Eleven Convention Center</p>
+      </div>
+      <div class="detail">
+        <p class="caps">Reception</p>
+        <p class="time">6:30 PM</p>
+        <p class="place"><b>Hall 3</b><br>Base Eleven Convention Center</p>
+      </div>
+    </div>
+    <p class="verse">‘Give thanks to the Lord, for he is good. His love endures forever.’<cite class="caps">Psalm 136:1</cite></p>
+    <div class="hero-actions">
+      <a class="btn on-ivory" id="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Gaby%20%26%20Catherine's%20Wedding&amp;dates=20270201T103000Z/20270201T153000Z&amp;details=Ceremony%204%3A00%20PM%20at%20The%20Pavilion.%20Reception%206%3A30%20PM%20in%20Hall%203.&amp;location=Base%20Eleven%20Convention%20Centre%2C%20Pala%2C%20Kerala%20686574" target="_blank" rel="noopener">Add to Google Calendar</a>
+    </div>
+  </div>
+</section>
+
+<section class="couple-band" id="couple">
+  <div class="wrap">
+    <h2 class="band-title">Gaby &amp; Catherine</h2>
+    <div class="couple">
+      <figure class="portrait">
+        <div class="frame" data-photo-key="bride"><span class="initial">&amp;</span><img data-photo="" draggable="false" src="photos/bride.jpg" alt="The bride, holding a bouquet of white flowers in a garden"></div>
+        <figcaption>The Bride</figcaption>
+      </figure>
+      <figure class="portrait">
+        <div class="frame" data-photo-key="groom"><span class="initial">&amp;</span><img data-photo="" draggable="false" src="photos/groom.jpg" alt="The groom in a leather jacket, looking to the side in a garden"></div>
+        <figcaption>The Groom</figcaption>
+      </figure>
+    </div>
+    <script type="application/json" id="crop-state">{"bride":{"w":900,"h":1350,"z":1.28,"cx":0.609375,"cy":0.6744791666666666},"groom":{"w":900,"h":1125,"z":1.29,"cx":0.6124031007751938,"cy":0.6124031007751938}}</script>
+  </div>
+</section>
+
+<section class="venue-band" id="venue">
+  <div class="wrap">
+    <h2 class="band-title" style="color: var(--ivory)">Getting there</h2>
+    <div class="venue">
+      <div class="pin-card">
+        <address>
+          <b>Venue</b>
+          The Pavilion, Base Eleven Convention Center<br>
+          Pala, Kerala<br>
+          India 686574
+        </address>
+        <div class="pin-actions">
+          <a class="btn solid" id="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=Base%20Eleven%20Convention%20Centre%2C%20Pala%2C%20Kerala%20686574" target="_blank" rel="noopener">Open in Maps</a>
+          <a class="btn" id="map-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Base%20Eleven%20Convention%20Centre%2C%20Pala%2C%20Kerala%20686574" target="_blank" rel="noopener">Get directions</a>
+          <button class="btn" type="button" id="copy-addr">Copy address</button>
+        </div>
+        <p class="hint" style="color: var(--ivory); opacity: .8; margin: 0;">Reception follows in Hall 3 at 6:30 PM, in the same building.</p>
+      </div>
+      <div class="routemap" aria-hidden="true">
+        <svg viewBox="0 0 320 240" fill="none" stroke="var(--gold)" stroke-width="1">
+          <path d="M10 190 C70 170 90 120 150 126 S250 90 310 40" stroke-opacity=".5" stroke-dasharray="3 5"></path>
+          <path d="M20 60 C80 80 120 40 180 70 S260 140 305 150" stroke-opacity=".28"></path>
+          <path d="M60 230 C70 170 120 150 130 100 S140 20 150 8" stroke-opacity=".28"></path>
+          <circle cx="150" cy="126" r="22" stroke-opacity=".35"></circle>
+          <circle cx="150" cy="126" r="38" stroke-opacity=".18"></circle>
+          <path d="M150 140 C138 122 134 114 134 106 a16 16 0 1 1 32 0 c0 8 -4 16 -16 34z" fill="var(--wine)" stroke="var(--gold)"></path>
+          <circle cx="150" cy="106" r="5" fill="var(--gold)" stroke="none"></circle>
+          <text x="150" y="190" text-anchor="middle" fill="var(--gold)" stroke="none" font-family="Josefin Sans, sans-serif" font-size="11" letter-spacing="3" font-weight="600">PALA, KERALA</text>
+        </svg>
+      </div>
+    </div>
+    <p class="venue-note" id="copy-status" role="status"></p>
+  </div>
+</section>
+
+<section class="rsvp-band" id="rsvp">
+  <div class="wrap">
+    <h2 class="band-title">Kindly RSVP</h2>
+    <p class="caps sub" style="text-align:center; margin: .4rem 0 0;">We look forward to celebrating with you</p>
+
+    <div class="rsvp-grid">
+      <form id="rsvp-form" autocomplete="off" novalidate="">
+        <div>
+          <label class="lab" for="guest-name">Your name</label>
+          <input type="text" id="guest-name" placeholder="Full name, or the family name" maxlength="80">
+        </div>
+
+        <fieldset>
+          <legend>Will you join us?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="attend" id="attend-yes" value="yes" checked=""><span>Joyfully accepts</span></label>
+            <label class="choice"><input type="radio" name="attend" id="attend-no" value="no"><span>Regretfully declines</span></label>
+          </div>
+        </fieldset>
+
+        <div id="party-wrap">
+          <label class="lab" for="party">Number attending</label>
+          <select id="party">
+            <option>1</option><option selected="">2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="lab" for="note">Message or dietary needs (optional)</label>
+          <textarea id="note" maxlength="300" placeholder="Anything we should know?"></textarea>
+        </div>
+
+        <fieldset>
+          <legend>Send your reply to</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="to" id="to-gaby" value="919447518866" checked=""><span>Gaby Saji</span></label>
+            <label class="choice"><input type="radio" name="to" id="to-saji" value="919447897537"><span>Saji Thomas</span></label>
+          </div>
+        </fieldset>
+
+        <div class="preview-box">
+          <label class="lab" for="preview">Your message</label>
+          <textarea id="preview" readonly=""></textarea>
+        </div>
+
+        <div class="send-row">
+          <a class="btn on-ivory solid" id="send-wa" href="https://wa.me/919447518866?text=Hello!%20This%20is%20%5Byour%20name%5D.%0ARSVP%20for%20Gaby%20%26%20Catherine's%20wedding%2C%20Monday%201%20February%202027%2C%20Pala.%0AWe%20will%20be%20attending%20with%202%20guests%20in%20total." target="_blank" rel="noopener" aria-disabled="true">Send on WhatsApp</a>
+          <button class="btn on-ivory" type="button" id="copy-msg">Copy message</button>
+        </div>
+        <p class="hint" id="send-hint">Enter your name to continue. WhatsApp opens with your reply written out; press send there to confirm.</p>
+      </form>
+
+      <aside>
+        <div class="contact-card">
+          <h3>Please respond by</h3>
+          <p class="deadline">5 January 2027</p>
+          <h3>RSVPs &amp; enquiries</h3>
+          <p class="by"><b>Saji Thomas</b><span>+91 94478 97537</span></p>
+          <p class="by"><b>Gaby Saji</b><span>+91 94475 18866</span></p>
+          <p class="hint">WhatsApp is available on both numbers.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="script">Gaby &amp; Catherine</p>
+    <p class="caps" style="font-size:.75rem">01 · 02 · 2027 &nbsp;·&nbsp; Pala, Kerala</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Countdown to 4:00 PM IST on 1 Feb 2027
+  var target = Date.parse("2027-02-01T16:00:00+05:30");
+  var diff = target - Date.now();
+  var days = Math.max(0, Math.ceil(diff / 86400000));
+  $("days").textContent = diff <= 0 ? "Today" : String(days);
+  $("days-label").textContent = diff <= 0 ? "we are married" : (days === 1 ? "day to go" : "days to go");
+
+  // Maps links
+  var venueQuery = "Base Eleven Convention Centre, Pala, Kerala 686574";
+  var q = encodeURIComponent(venueQuery);
+  $("map-open").href = "https://www.google.com/maps/search/?api=1&query=" + q;
+  $("map-dir").href = "https://www.google.com/maps/dir/?api=1&destination=" + q;
+
+  // Calendar link (10:30 UTC = 4:00 PM IST)
+  var calText = encodeURIComponent("Gaby & Catherine's Wedding");
+  var calDetails = encodeURIComponent("Ceremony 4:00 PM at The Pavilion. Reception 6:30 PM in Hall 3.");
+  $("cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + calText +
+    "&dates=20270201T103000Z/20270201T153000Z&details=" + calDetails + "&location=" + q;
+
+  // Copy helpers
+  function copyText(text, fallbackEl, done) {
+    var ok = function () { done(true); };
+    var fail = function () {
+      if (fallbackEl) { fallbackEl.focus(); fallbackEl.select(); }
+      done(false);
+    };
+    try {
+      navigator.clipboard.writeText(text).then(ok, fail);
+    } catch (e) { fail(); }
+  }
+  $("copy-addr").addEventListener("click", function () {
+    var addr = "The Pavilion, Base Eleven Convention Center, Pala, Kerala, India 686574";
+    var s = $("copy-status");
+    copyText(addr, null, function (ok) {
+      s.textContent = ok ? "Address copied." : "Copy was blocked. Select the address above and copy it.";
+      s.className = "venue-note" + (ok ? " copied" : "");
+    });
+  });
+
+  // RSVP message
+  var nameEl = $("guest-name"), partyEl = $("party"), noteEl = $("note"), prevEl = $("preview");
+  var sendEl = $("send-wa"), hintEl = $("send-hint");
+  var defaultHint = hintEl.textContent;
+
+  function attending() { return $("attend-yes").checked; }
+  function recipient() { return document.querySelector('input[name="to"]:checked').value; }
+
+  function build() {
+    var name = nameEl.value.trim();
+    var yes = attending();
+    $("party-wrap").hidden = !yes;
+    var lines = [
+      "Hello! This is " + (name || "[your name]") + ".",
+      "RSVP for Gaby & Catherine's wedding, Monday 1 February 2027, Pala.",
+      yes ? "We will be attending with " + partyEl.value + " guest" + (partyEl.value === "1" ? "" : "s") + " in total." : "Sadly we are unable to attend."
+    ];
+    var note = noteEl.value.trim();
+    if (note) lines.push("Note: " + note);
+    var text = lines.join("\n");
+    prevEl.value = text;
+    sendEl.href = "https://wa.me/" + recipient() + "?text=" + encodeURIComponent(text);
+    var ready = name.length > 1;
+    sendEl.setAttribute("aria-disabled", ready ? "false" : "true");
+    hintEl.textContent = ready ? defaultHint.replace("Enter your name to continue. ", "") : defaultHint;
+  }
+  ["input", "change"].forEach(function (ev) {
+    $("rsvp-form").addEventListener(ev, build);
+  });
+  $("rsvp-form").addEventListener("submit", function (e) { e.preventDefault(); });
+  $("copy-msg").addEventListener("click", function () {
+    var b = $("copy-msg");
+    copyText(prevEl.value, prevEl, function (ok) {
+      b.textContent = ok ? "Copied" : "Select and copy";
+      setTimeout(function () { b.textContent = "Copy message"; }, 2200);
+    });
+  });
+  build();
+
+  // Photos: if a file is missing, the monogram frame stays
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-photo]"), function (img) {
+    var drop = function () { img.remove(); };
+    img.addEventListener("error", drop);
+    if (img.complete && img.naturalWidth === 0) drop();
+  });
+})();
+</script>
+
+<script>
+/* Photo framing. Each photo is stored as zoom (1 = just covers the 4:5 frame) and a centre point
+   (cx, cy) in image coordinates. Everything is positioned in percentages of the frame, so it
+   stays responsive. Editors get an "Adjust photos" mode that saves by republishing the page. */
+(function () {
+  var stateEl = document.getElementById("crop-state");
+  var state;
+  try { state = JSON.parse(stateEl.textContent); } catch (e) { return; }
+  var FR = 1.25; // frame height / frame width (4:5)
+  var frames = {};
+  Array.prototype.forEach.call(document.querySelectorAll("[data-photo-key]"), function (f) {
+    frames[f.getAttribute("data-photo-key")] = f;
+  });
+  var keys = Object.keys(frames);
+  var editing = false, working = null, drag = null, bar = null, hint = null, ctls = [];
+
+  function clamp(v, a, b) { return Math.min(b, Math.max(a, v)); }
+  function cur() { return editing ? working : state; }
+  function geo(p) {
+    var ar = p.h / p.w;
+    var D = Math.max(1, FR / ar) * p.z;
+    return { D: D, Dh: D * ar };
+  }
+  function fix(p) {
+    p.z = clamp(p.z, 1, 3);
+    var g = geo(p);
+    p.cx = clamp(p.cx, 0.5 / g.D, 1 - 0.5 / g.D);
+    p.cy = clamp(p.cy, (FR / 2) / g.Dh, 1 - (FR / 2) / g.Dh);
+  }
+  function apply(key) {
+    var p = cur()[key], f = frames[key];
+    var img = f && f.querySelector("img");
+    if (!p || !img) return;
+    fix(p);
+    var g = geo(p);
+    img.style.objectFit = "fill";
+    img.style.width = (g.D * 100) + "%";
+    img.style.height = "auto";
+    img.style.left = ((0.5 - p.cx * g.D) * 100) + "%";
+    img.style.top = (((FR / 2 - p.cy * g.Dh) / FR) * 100) + "%";
+  }
+  keys.forEach(apply);
+
+  /* ---- editor (only for people who can edit this page) ---- */
+  function setHint(text, isErr) {
+    if (!hint) return;
+    hint.textContent = text;
+    hint.className = "crop-hint" + (isErr ? " err" : "");
+  }
+  function mk(tag, attrs, text) {
+    var el = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+    if (text) el.textContent = text;
+    return el;
+  }
+  function mountBar(message, isErr) {
+    var host = document.querySelector(".couple");
+    if (!host || bar) return;
+    bar = mk("div", { "class": "crop-bar", "data-editor": "" });
+    var b = mk("button", { "class": "btn", type: "button", id: "adjust-btn" }, "Adjust photos");
+    b.addEventListener("click", startEdit);
+    hint = mk("p", { "class": "crop-hint", role: "status" });
+    bar.appendChild(b);
+    bar.appendChild(hint);
+    host.parentNode.insertBefore(bar, host.nextSibling);
+    if (message) setHint(message, isErr);
+  }
+  function unmountBar() {
+    if (bar && bar.parentNode) bar.parentNode.removeChild(bar);
+    bar = null; hint = null;
+  }
+  function clearControls() {
+    ctls.forEach(function (c) { if (c.parentNode) c.parentNode.removeChild(c); });
+    ctls = [];
+    keys.forEach(function (k) {
+      frames[k].classList.remove("editing");
+      frames[k].removeAttribute("tabindex");
+      frames[k].removeAttribute("aria-label");
+    });
+  }
+  function startEdit() {
+    working = JSON.parse(JSON.stringify(state));
+    editing = true;
+    unmountBar();
+    keys.forEach(function (k) {
+      var f = frames[k];
+      f.classList.add("editing");
+      f.setAttribute("tabindex", "0");
+      f.setAttribute("aria-label", "Drag to reposition the " + k + " photo. Arrow keys also move it.");
+      var wrap = mk("div", { "class": "crop-ctl", "data-editor": "" });
+      var lab = mk("label", { "for": "zoom-" + k }, "Zoom: " + k);
+      var rng = mk("input", { type: "range", id: "zoom-" + k, min: "1", max: "3", step: "0.01" });
+      rng.value = String(working[k].z);
+      rng.addEventListener("input", function () {
+        working[k].z = parseFloat(rng.value);
+        apply(k);
+      });
+      wrap.appendChild(lab); wrap.appendChild(rng);
+      f.parentNode.appendChild(wrap);
+      ctls.push(wrap);
+    });
+    bar = mk("div", { "class": "crop-bar", "data-editor": "" });
+    var save = mk("button", { "class": "btn solid", type: "button", id: "crop-save" }, "Save framing");
+    var cancel = mk("button", { "class": "btn", type: "button", id: "crop-cancel" }, "Cancel");
+    hint = mk("p", { "class": "crop-hint", role: "status" }, "Drag each photo to move it, and use the slider to zoom.");
+    save.addEventListener("click", saveEdit);
+    cancel.addEventListener("click", function () { stopEdit(); });
+    bar.appendChild(save); bar.appendChild(cancel); bar.appendChild(hint);
+    document.querySelector(".couple").parentNode.appendChild(bar);
+  }
+  function stopEdit(message, isErr) {
+    editing = false; working = null; drag = null;
+    clearControls();
+    unmountBar();
+    keys.forEach(apply);
+    mountBar(message, isErr);
+  }
+
+  keys.forEach(function (k) {
+    var f = frames[k];
+    f.addEventListener("pointerdown", function (e) {
+      if (!editing) return;
+      var p = working[k];
+      drag = { key: k, x: e.clientX, y: e.clientY, cx: p.cx, cy: p.cy };
+      try { f.setPointerCapture(e.pointerId); } catch (err) {}
+      e.preventDefault();
+    });
+    f.addEventListener("pointermove", function (e) {
+      if (!editing || !drag || drag.key !== k) return;
+      var p = working[k], g = geo(p), W = f.clientWidth || 1;
+      p.cx = drag.cx - (e.clientX - drag.x) / (g.D * W);
+      p.cy = drag.cy - (e.clientY - drag.y) / (g.Dh * W);
+      apply(k);
+    });
+    var end = function () { drag = null; };
+    f.addEventListener("pointerup", end);
+    f.addEventListener("pointercancel", end);
+    f.addEventListener("keydown", function (e) {
+      if (!editing) return;
+      var p = working[k], g = geo(p), step = 0.02;
+      var map = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+      if (!map[e.key]) return;
+      e.preventDefault();
+      p.cx += map[e.key][0] / g.D;
+      p.cy += map[e.key][1] / g.Dh;
+      apply(k);
+    });
+  });
+
+  function snapshotDoc(next) {
+    var json = JSON.stringify(next).replace(/</g, "\\u003c");
+    var clone = document.body.cloneNode(true);
+    var s = clone.querySelector("#crop-state");
+    if (s) s.textContent = json;
+    Array.prototype.forEach.call(clone.querySelectorAll("[data-editor]"), function (n) { n.parentNode.removeChild(n); });
+    Array.prototype.forEach.call(clone.querySelectorAll("img[data-photo]"), function (i) { i.removeAttribute("style"); });
+    Array.prototype.forEach.call(clone.querySelectorAll("[data-photo-key]"), function (f) {
+      f.classList.remove("editing"); f.removeAttribute("tabindex"); f.removeAttribute("aria-label");
+    });
+    return "<!doctype html><html><head>" + document.head.innerHTML + "</head><body>" + clone.innerHTML + "</body></html>";
+  }
+  function saveEdit() {
+    var next = JSON.parse(JSON.stringify(working));
+    keys.forEach(function (k) { fix(next[k]); });
+    setHint("Saving...");
+    window.claude.use("artifact").then(function (art) {
+      if (!art) throw { code: "not_granted" };
+      editing = false; working = null; drag = null;
+      clearControls();
+      unmountBar();
+      state = next;
+      keys.forEach(apply);
+      return art.publish(snapshotDoc(next));
+    }).then(function () {
+      mountBar("Saved. The page is reloading with the new framing.");
+    }).catch(function (err) {
+      var code = err && err.code;
+      if (code === "conflict") { return; } // the page reloads to the newest version
+      mountBar(code === "not_writer" || code === "not_granted"
+        ? "Only people who can edit this page can save the framing."
+        : "Could not save the framing. Please try again.", true);
+    });
+  }
+
+  if (window.claude && typeof window.claude.use === "function") {
+    Promise.all([window.claude.use("user"), window.claude.use("artifact")]).then(function (r) {
+      var user = r[0], art = r[1];
+      if (!user || !art) return;
+      return Promise.resolve(user.canEdit()).then(function (ok) { if (ok === true) mountBar(); });
+    }).catch(function () {});
+  }
+})();
+</script>
+
+</body></html>
